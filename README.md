@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:150458,50:3776AB,100:F2C811&height=200&section=header&text=Rayane%20Rocha&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Análise%20de%20Dados%20%7C%20BI%20%7C%20Python%20%7C%20SQL&descAlignY=58&descSize=18"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Olá%2C+eu+sou+a+Rayane!+👋;Transformando+dados+em+decisões+📊;Python+%7C+SQL+%7C+Power+BI+🚀"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Olá%2C+eu+sou+a+Rayane!+👋;Transformando+dados+em+decisões+📊;Python+%7C+SQL+%7C+Power+BI+"/>
 
 </div>
 
