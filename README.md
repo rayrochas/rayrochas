@@ -69,16 +69,6 @@ class Rayane:
 
 <br>
 
-## 🐍 Atividade
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEUUSUARIO&theme=react-dark&hide_border=true&area=true"/>
-
-</div>
-
-<br>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2C811,50:3776AB,100:150458&height=120&section=footer"/>
